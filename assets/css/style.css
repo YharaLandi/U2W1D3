@@ -1,0 +1,706 @@
+/* Lasciate ogne speranza, voi ch'intrate*/
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333333;
+    background-color: #fbebfd;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#siteHeader {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-image: url(https://images.unsplash.com/photo-1557682250-33bd709cbe85?q=80&w=1129&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px 16px 0;
+    border-bottom: 4px solid hsl(293, 55%, 35%);
+}
+
+#siteHeader h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-shadow: 0 5px 9px rgba(0, 0, 0, 0.5);
+    margin-bottom: -8px;
+}
+
+.cute {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+nav li {
+    text-align: center;
+}
+
+
+
+nav a {
+    color: hsl(293, 55%, 15%);
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin: 4px 3px;
+    border-radius: 50%;
+    border: 1px solid hsl(293, 55%, 65%);
+    background-color: rgba(255, 255, 255, 0.062);
+    font-size: 0;
+}
+
+nav a i {
+    font-size: 1.2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 0;
+    padding: 12px 0 16px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+main {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 12px 24px;
+    margin-top: 16px;
+}
+
+main>div {
+    margin-bottom: 24px;
+    padding: 0 15px 10px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+main h2 {
+    font-size: 1.4rem;
+    color: hsl(293, 55%, 35%);
+    font-family: "Pirata One", cursive;
+}
+
+main div>h2::before {
+    content: "◊ ";
+    color: hsl(293, 55%, 35%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main h3 {
+    font-size: 1.15rem;
+    color: hsl(293, 55%, 35%);
+    text-align: left;
+}
+
+#chiSono,
+#competenze,
+#progetti,
+#esperienze,
+#contatti {
+    background-color: #ffffff;
+    text-align: justify;
+}
+
+#chiSono>p,
+#competenze>p,
+#progetti>p,
+#esperienze>p,
+#contatti>p,
+#chiSono>h2,
+#competenze>h2,
+#progetti>h2,
+#esperienze>h2,
+#contatti>h2 {
+    padding-left: 10px;
+}
+
+#chiSono p:first-of-type {
+    font-size: 1.1rem;
+    color: #000000;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border: 4px solid hsl(293, 55%, 35%);
+    border-radius: 50%;
+    display: block;
+    flex-shrink: 0;
+    margin: 0 auto 16px;
+}
+
+.bio {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 10px;
+}
+
+#chiSono p:first-of-type::first-letter {
+    font-size: 1rem;
+    font-weight: normal;
+    float: none;
+    color: inherit;
+}
+
+/*competenze*/
+#skillPills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 10px 12px;
+}
+
+.skillRow {
+    display: contents;
+}
+
+.skillRow h3 {
+    display: none;
+}
+
+.skillDescription {
+    display: none;
+}
+
+.skillBarra {
+    display: none;
+}
+
+.skillBtn {
+    display: inline-block;
+    background-color: hsl(293, 55%, 35%);
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    margin: 0;
+    width: auto;
+    min-width: unset;
+}
+
+.skillBtn i {
+    font-size: 0.85rem;
+    margin-right: 5px;
+}
+
+.skillBtn:hover {
+    background-color: hsl(293, 55%, 50%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.barra {
+    height: 12px;
+    background-color: hsl(293, 55%, 35%);
+    border-radius: 6px;
+}
+
+.skillRow:nth-child(3) .barra {
+    width: 85%;
+}
+
+.skillRow:nth-child(4) .barra {
+    width: 70%;
+}
+
+.skillRow:nth-child(5) .barra {
+    width: 60%;
+}
+
+.skillRow:nth-child(6) .barra {
+    width: 75%;
+}
+
+.skillRow:nth-child(7) .barra {
+    width: 65%;
+}
+
+/*progetti*/
+#progetti {
+    padding-bottom: 40px;
+}
+
+#projectGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 10px;
+}
+
+.project:nth-of-type(odd) {
+    background-color: #fbe3fd;
+    border-left: solid 6px hsl(293, 55%, 70%);
+}
+
+.project:nth-of-type(even) {
+    background-color: #f4e8f2;
+    border-left: solid 6px hsl(293, 55%, 35%);
+}
+
+.project {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 0 0 10px 20px;
+    border-radius: 10px;
+}
+
+.project h3 {
+    padding-top: 10px;
+}
+
+.project:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project:first-of-type {
+    position: relative;
+}
+
+.project:first-of-type::after {
+    content: "NEW";
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 4px 12px;
+    background-color: hsl(293, 55%, 35%);
+    color: #ffffff;
+    border-radius: 0 10px 0 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.project a {
+    color: #eb08b2;
+    font-size: 1em;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.project a:hover {
+    color: #7F288A;
+    border-bottom: solid 4px #7F288A;
+    text-decoration: none;
+}
+
+.project a:visited {
+    color: #eb08b2;
+}
+
+/*link per la pagina extra*/
+.altriProgetti {
+    color: #eb08b2;
+    font-size: 1em;
+    text-decoration: none;
+    float: right;
+    margin-right: 25px;
+    font-weight: 600;
+    border-bottom: solid 2px #eb08b2;
+}
+
+.altriProgetti:visited {
+    color: #eb08b2;
+}
+
+.altriProgetti:hover {
+    color: #7F288A;
+    border-bottom: solid 2px #7F288A;
+}
+
+/*tabella esperienze*/
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table caption {
+    font-weight: 600;
+    text-align: left;
+    font-style: italic;
+}
+
+table,
+th,
+td {
+    border: none;
+}
+
+td {
+    border-bottom: 1px solid hsl(293, 55%, 40%);
+}
+
+thead tr {
+    background-color: #f4e8f2;
+}
+
+th,
+td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    color: hsl(293, 55%, 35%);
+}
+
+input,
+textarea,
+select {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 0.95rem;
+    width: 100%;
+    background-color: hsl(293, 55%, 65%);
+    color: white;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ffffff;
+    font-style: italic;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: hsl(293, 55%, 35%);
+    color: #ffffff;
+}
+
+.consenso {
+    width: auto;
+}
+
+button {
+    color: #ffffff;
+    background-color: hsl(293, 55%, 35%);
+    font-weight: bold;
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-size: 0; /* nasconde il testo in mobile */
+}
+
+button i {
+    font-size: 1.2rem; /* l'icona resta visibile */
+}
+
+button:hover {
+    color: #eeeeee;
+    background-color: hsl(293, 55%, 15%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+#siteFooter {
+    background-color: hsl(293, 25%, 13%);
+    color: #ffffff;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 20px;
+}
+
+#siteFooter p {
+    margin: 0;
+    padding: 10px;
+}
+
+/* Back-to-top: bottone fisso in basso a destra */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: hsl(293, 55%, 35%);
+    color: #ffffff;
+    text-align: center;
+    line-height: 48px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+    z-index: 50;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.back-to-top:hover {
+    background-color: hsl(293, 55%, 50%);
+}
+
+/* Overlay scuro */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    z-index: 1000;
+}
+
+.overlay[hidden] {
+    display: none;
+}
+
+/* Modal centrato nell'overlay */
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    width: 92%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.modal h2 {
+    margin-top: 0;
+    font-family: "Pirata One", cursive;
+    color: hsl(293, 55%, 35%);
+}
+
+.modal h2::before {
+    content: "◊ ";
+    color: hsl(293, 55%, 35%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal .close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+    color: #555;
+    width: auto;
+    min-width: unset;
+    padding: 4px 8px;
+    box-shadow: none;
+}
+
+.modal .close:hover {
+    color: hsl(293, 55%, 35%);
+    background: none;
+    box-shadow: none;
+}
+
+/* Bottone apertura modal */
+.btn-primary {
+    color: #ffffff;
+    background-color: hsl(293, 55%, 35%);
+    font-weight: bold;
+    width: auto;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.btn-primary i {
+    font-size: 1rem;
+    margin-right: 6px;
+}
+
+.btn-primary:hover {
+    background-color: hsl(293, 55%, 50%);
+}
+
+/*nuova pagina*/
+.projectCard {
+    background-color: #ffffff;
+    text-align: justify;
+    padding: 32px;
+    margin-bottom: 24px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.projectCard a {
+    color: #eb08b2;
+    font-size: 1em;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.projectCard a:hover {
+    color: #7F288A;
+    border-bottom: solid 4px #7F288A;
+    text-decoration: none;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    #siteHeader {
+        padding: 20px 20px 0;
+    }
+
+    #siteHeader h1 {
+        font-size: 3rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+        display: inline-flex;
+        width: auto;
+        height: auto;
+        margin: 0 6px;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+
+    nav a i {
+        font-size: 1rem;
+        margin-right: 4px;
+    }
+
+    nav ul {
+        margin-bottom: 36px;
+    }
+
+    main {
+        margin-top: 24px;
+        padding: 0 20px 32px;
+    }
+
+    main h2 {
+        font-size: 2rem;
+    }
+
+    /* Bio flex row */
+    .bio {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .avatar {
+        margin: 0;
+    }
+
+    #chiSono p:first-of-type::first-letter {
+        font-size: 4rem;
+        font-weight: bold;
+        float: left;
+        line-height: 0.8;
+        margin-right: 8px;
+        margin-top: 4px;
+        color: hsl(293, 55%, 35%);
+    }
+
+    /* Competenze: barre al posto delle pills */
+    #skillPills {
+        display: block;
+        padding: 0;
+    }
+
+    .skillRow {
+        display: block;
+        padding: 12px 16px 26px;
+    }
+
+    .skillRow h3 {
+        display: block;
+        font-size: 1em;
+        margin: 0 0 -5px 0;
+    }
+
+    .skillDescription {
+        display: block;
+        color: #aaa7aa;
+        margin: 10px 0;
+        padding: 0;
+    }
+
+    .skillBarra {
+        display: block;
+        background-color: #e0e0e0;
+        border-radius: 6px;
+        height: 12px;
+    }
+
+    .skillBtn {
+        display: none;
+    }
+
+    /* Progetti affiancati */
+    #projectGrid {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .project {
+        flex: 1 1 260px;
+    }
+
+    .altriProgetti {
+        float: right;
+        display: inline;
+        margin-right: 25px;
+    }
+
+    /* Form */
+    input,
+    textarea,
+    select {
+        width: 60%;
+    }
+
+    button {
+        width: auto;
+        min-width: 140px;
+        font-size: 1rem;
+        padding: 12px 24px;
+    }
+
+    button i {
+        font-size: 1rem;
+        margin-right: 6px;
+    }
+
+    table {
+        display: table;
+        overflow-x: visible;
+    }
+
+    .projectCard {
+        padding: 32px;
+    }
+}
